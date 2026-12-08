@@ -82,7 +82,7 @@ Then delete `~/.claude/vibecard-discord/` if you want to remove your saved stats
 
 ## Credits
 
-Animated Clawd GIFs from [clawd-400](https://github.com/khiqwq/clawd-400) by khiqwq (CC BY 4.0), loaded from GitHub. Clawd and Claude are Anthropic's; this plugin is fan-made and unofficial. Discord is a trademark of Discord Inc.
+Animated Clawd GIFs from [clawd-400](https://github.com/khiqwq/clawd-400) by khiqwq (CC BY 4.0), loaded from GitHub. The banner's DJ Clawd is `041_dj_deck` from the same set. Clawd and Claude are Anthropic's; this plugin is fan-made and unofficial. Discord is a trademark of Discord Inc.
 
 ## License
 
