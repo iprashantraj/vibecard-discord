@@ -1,6 +1,6 @@
 {
   "name": "cute-discord-card",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Unofficial. Shows what Claude Code is doing on your Discord profile, with animated Clawd GIFs, live states, daily stats and a pause switch.",
   "author": { "name": "Prashant Raj", "url": "https://github.com/iprashantraj" },
   "homepage": "https://github.com/iprashantraj/cute-discord-card",
