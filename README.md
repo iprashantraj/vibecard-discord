@@ -1,4 +1,4 @@
-# cute-discord-card
+# vibecard-discord
 
 A Claude Code plugin that shows what Claude is doing on your Discord profile, with animated Clawd GIFs. It is unofficial and not affiliated with Anthropic or Discord.
 
@@ -11,8 +11,8 @@ A Claude Code plugin that shows what Claude is doing on your Discord profile, wi
 You need the Discord desktop app running on the same computer, and Node.js 18+. In Claude Code:
 
 ```
-/plugin marketplace add iprashantraj/cute-discord-card
-/plugin install cute-discord-card@cute-discord-card
+/plugin marketplace add iprashantraj/vibecard-discord
+/plugin install vibecard-discord@vibecard-discord
 ```
 
 Restart Claude Code. The card appears with your next session and goes away when Claude Code closes. No Discord setup is needed. It works on macOS, Linux and Windows.
@@ -34,7 +34,7 @@ The second line rotates every 15 seconds through the project and branch, the mod
 
 ## Settings
 
-Run `/plugin configure cute-discord-card@cute-discord-card`:
+Run `/plugin configure vibecard-discord@vibecard-discord`:
 
 - **Private folders**: comma-separated folders (`~/work/client-app`) or project names. They show as "a private project", with no branch or file names.
 - **Button label / Button link**: a link button on your card, such as your GitHub profile. Others see it; Discord hides it on your own card.
@@ -56,15 +56,15 @@ The card never shows your code, prompts or Claude's answers. It does show projec
 
 ## How it works
 
-Hooks run `scripts/hook.js` on Claude Code events. It records the current state in `~/.claude/cute-discord-card/` and starts `presence.js`, which sends the card to the Discord desktop app over Discord's local connection (Rich Presence). Nothing is hosted; the GIFs load from GitHub.
+Hooks run `scripts/hook.js` on Claude Code events. It records the current state in `~/.claude/vibecard-discord/` and starts `presence.js`, which sends the card to the Discord desktop app over Discord's local connection (Rich Presence). Nothing is hosted; the GIFs load from GitHub.
 
 ## Uninstall
 
 ```
-/plugin uninstall cute-discord-card@cute-discord-card
+/plugin uninstall vibecard-discord@vibecard-discord
 ```
 
-Then delete `~/.claude/cute-discord-card/` if you want to remove your saved stats.
+Then delete `~/.claude/vibecard-discord/` if you want to remove your saved stats.
 
 ## Credits
 

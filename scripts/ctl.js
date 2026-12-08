@@ -8,7 +8,7 @@ import { mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { homedir } from "node:os";
 import { join } from "node:path";
 
-const DIR = join(homedir(), ".claude", "cute-discord-card");
+const DIR = join(homedir(), ".claude", "vibecard-discord");
 const FILE = join(DIR, "pause.json");
 const UNITS = { m: 60_000, h: 3_600_000, d: 86_400_000 };
 const [cmd = "status", dur] = process.argv.slice(2);

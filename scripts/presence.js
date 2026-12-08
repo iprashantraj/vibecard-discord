@@ -9,7 +9,7 @@ import { connect as netConnect } from "node:net";
 import { homedir, tmpdir } from "node:os";
 import { join } from "node:path";
 
-const DATA = join(homedir(), ".claude", "cute-discord-card");
+const DATA = join(homedir(), ".claude", "vibecard-discord");
 const read = (f) => { try { return JSON.parse(readFileSync(join(DATA, f), "utf8")); } catch { return null; } };
 
 // One instance only: further sessions reuse the running one.

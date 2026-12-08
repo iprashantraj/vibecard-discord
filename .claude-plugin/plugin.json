@@ -1,10 +1,10 @@
 {
-  "name": "cute-discord-card",
-  "version": "1.0.1",
+  "name": "vibecard-discord",
+  "version": "1.1.0",
   "description": "Unofficial. Shows what Claude Code is doing on your Discord profile, with animated Clawd GIFs, live states, daily stats and a pause switch.",
   "author": { "name": "Prashant Raj", "url": "https://github.com/iprashantraj" },
-  "homepage": "https://github.com/iprashantraj/cute-discord-card",
-  "repository": "https://github.com/iprashantraj/cute-discord-card",
+  "homepage": "https://github.com/iprashantraj/vibecard-discord",
+  "repository": "https://github.com/iprashantraj/vibecard-discord",
   "license": "MIT",
   "keywords": ["discord", "rich-presence", "status"],
   "userConfig": {

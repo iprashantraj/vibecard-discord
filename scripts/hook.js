@@ -1,5 +1,5 @@
 // Claude Code hook for the Discord presence plugin.
-// Records what Claude is doing in ~/.claude/cute-discord-card/ for presence.js to show,
+// Records what Claude is doing in ~/.claude/vibecard-discord/ for presence.js to show,
 // and starts presence.js when a session starts. Never blocks Claude: errors are
 // swallowed and the hook always exits 0.
 import { spawn } from "node:child_process";
@@ -7,7 +7,7 @@ import { closeSync, fstatSync, mkdirSync, openSync, readFileSync, readSync, stat
 import { homedir } from "node:os";
 import { basename, dirname, join, resolve } from "node:path";
 
-const DATA = join(homedir(), ".claude", "cute-discord-card");
+const DATA = join(homedir(), ".claude", "vibecard-discord");
 
 const EDIT_TOOLS = ["Edit", "Write", "MultiEdit", "NotebookEdit"];
 const READ_TOOLS = ["Read", "Grep", "Glob", "LS"];
