@@ -1,10 +1,24 @@
+<p align="center">
+  <img src="assets/banner.png" alt="vibecard: your Claude Code vibe, live on your Discord profile" width="100%">
+</p>
+
+<p align="center">
+  <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/license-MIT-a78bfa"></a>
+  <img alt="Claude Code plugin" src="https://img.shields.io/badge/Claude%20Code-plugin-f48fb1">
+  <img alt="macOS, Linux, Windows" src="https://img.shields.io/badge/macOS%20%C2%B7%20Linux%20%C2%B7%20Windows-ok-23a55a">
+  <img alt="No setup" src="https://img.shields.io/badge/setup-none-5865f2">
+</p>
+
 # vibecard-discord
 
-A Claude Code plugin that shows what Claude is doing on your Discord profile, with animated Clawd GIFs. It is unofficial and not affiliated with Anthropic or Discord.
+A cute Claude Code plugin that shows what Claude is doing on your Discord profile, with animated pixel Clawd GIFs. Unofficial: not affiliated with Anthropic or Discord.
 
-> **Claude Code**
-> Running tests
-> in my-app · main
+- 🎮 **Live states**: thinking, editing `app.ts`, running tests, searching the web…
+- 🎉 **Reactions**: tests passed, shipped it, squashing a bug
+- 📊 **Daily stats**: prompts, lines changed, your day streak
+- ☕ **Moods**: coffee break when idle, a sleepy card after midnight
+- 🔒 **Private folders** and a `/presence off` pause switch
+- ✨ **No setup**: no Discord app, no tokens, no npm install
 
 ## Install
 
