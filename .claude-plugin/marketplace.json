@@ -1,0 +1,14 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "cute-discord-card",
+  "description": "A cute, unofficial Discord card for Claude Code.",
+  "owner": { "name": "Prashant Raj", "url": "https://github.com/iprashantraj" },
+  "plugins": [
+    {
+      "name": "cute-discord-card",
+      "description": "Unofficial. Shows what Claude Code is doing on your Discord profile.",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}

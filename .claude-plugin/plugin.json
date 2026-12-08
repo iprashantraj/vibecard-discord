@@ -1,0 +1,42 @@
+{
+  "name": "cute-discord-card",
+  "version": "1.0.0",
+  "description": "Unofficial. Shows what Claude Code is doing on your Discord profile, with animated Clawd GIFs, live states, daily stats and a pause switch.",
+  "author": { "name": "Prashant Raj", "url": "https://github.com/iprashantraj" },
+  "homepage": "https://github.com/iprashantraj/cute-discord-card",
+  "repository": "https://github.com/iprashantraj/cute-discord-card",
+  "license": "MIT",
+  "keywords": ["discord", "rich-presence", "status"],
+  "userConfig": {
+    "private_folders": {
+      "type": "string",
+      "title": "Private folders",
+      "description": "Comma-separated folders (~ allowed) or project names. These show as \"a private project\", with no branch or file names.",
+      "default": ""
+    },
+    "button_label": {
+      "type": "string",
+      "title": "Button label",
+      "description": "Text of an optional link button on your card, such as My GitHub. Others see it; Discord hides it on your own card.",
+      "default": "My GitHub"
+    },
+    "button_url": {
+      "type": "string",
+      "title": "Button link",
+      "description": "Where the button goes, such as https://github.com/your-name. Leave empty for no button.",
+      "default": ""
+    },
+    "waiting_image": {
+      "type": "string",
+      "title": "Waiting image",
+      "description": "Public https:// PNG or GIF shown while Claude waits for you. Leave empty for the default Clawd.",
+      "default": ""
+    },
+    "application_id": {
+      "type": "string",
+      "title": "Discord application ID",
+      "description": "Only to use your own Discord application. Leave empty to use the shared one.",
+      "default": ""
+    }
+  }
+}
